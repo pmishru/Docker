@@ -1,0 +1,5 @@
+FROM python
+
+WORKDIR /myapp
+COPY myapp.py .
+CMD ["python3", "myapp.py"]
